@@ -1,0 +1,11 @@
+Symmetric hover authority after the loss of rotor 1 (roll, pitch in l*Tmax; yaw in kappa*Tmax)
+  TWR = 2.0
+    nominal (6 rotors)                         roll  1.50  pitch  1.73  yaw +-3.00
+    rotor 1 removed, yaw held, forward only    roll  0.00  pitch  0.00  yaw +-0.00
+    PX4 mode 1 (opposite rotor off)            roll  1.00  pitch  0.58  yaw dropped
+    PX4 mode 2 (opposite reversible)           roll  0.75  pitch  0.69  yaw +-1.00
+  TWR = 2.5
+    nominal (6 rotors)                         roll  1.50  pitch  1.73  yaw +-2.40
+    rotor 1 removed, yaw held, forward only    roll  0.00  pitch  0.00  yaw +-0.00
+    PX4 mode 1 (opposite rotor off)            roll  1.00  pitch  0.87  yaw dropped
+    PX4 mode 2 (opposite reversible)           roll  1.20  pitch  0.69  yaw +-1.20
